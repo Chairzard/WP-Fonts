@@ -73,8 +73,8 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Beholden Book**|WP Beholder Book|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes ligature kerning/metrics, removes some blank glyphs, and cleans up the c2sc/smcp tables.|
 |**Besley**|WP Bestley|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Made substantial kerning improvements to the SMCP glyphs and made the question mark more sane.|
 |**BIZ UDPMincho**|WP B Mincho|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Japanese characters have been removed.|
-|**Bitter**|WP Bittersweet|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes bugs with the fi/ffi ligatures and the small-caps table.|
-|**Bitter (traditional x)**|WP Bxtter|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Swaps the lowercase x for the more traditional version. (`x` and `x.ss01`). Same bug fixes as above.|
+|**Bitter**|WP Sour|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes bugs with the fi/ffi ligatures and the small-caps table.|
+|**Bitter (traditional x)**|WP Sxur|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Swaps the lowercase x for the more traditional version. (`x` and `x.ss01`). Same bug fixes as above.|
 |**Bona Nova**|WP Bona|SIL Open Font License (version 1.1)|✅|✅|❌|✅|Fixes a bug in the base italic file; no further changes.|
 |**Caladea**|WP Calamari|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Cascadia Mono**|WP Dishwasher|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
@@ -97,7 +97,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Domine**|WP Dopamine|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**DP Sans Mono**|WP Proofreader|Other (see included license)|❌|❌|❌|❌|Monospaced font.|
 |**Drafting Mono**|WP Drafting|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Monospaced font. Modified to enable the monospace flag in KOReader. Vertical metrics have also been corrected.|
-|**DSE Typewriter**|WP DSE|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
+|**DSE Typewriter**|WP ETF|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
 |**EB Garamond**|WP Garamond|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Combines the small caps kerning used in Garamontio with Octavio Pardo's EB Garamond font. Out of an abudance of caution, I've disabled petite caps (ebooks *almost* never use them, but I didn't fix those, so I don't want books to accidentally call them).|
 |**Eczar**|WP Ick|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Electrum ADF**|WP Electric|GNU GENERAL PUBLIC LICENSE Version 2|✅|✅|✅|✅|Fixes metadata bugs and enables oldstyle figures.|
@@ -128,8 +128,8 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Hundar**|WP Charles|SIL Open Font License (version 1.1)|❌|❌|❌|❌|An interesting font that's in development. For some reason, the version available on the project's Github repo page is missing small caps, but I was able to pull them and add them into the font from sample docs on the project's website. I also fixed the broken ligature table and reduced word spacing.|
 |**Hyde**|WP Jekyll|SIL Open Font License (version 1.1)|✅|✅|❌|⚠️|Kerning for the existing small capital letters has been improved. Small caps in the italicized file have had an oblique effect added. Small caps in the bold style are scaled-down letters. Vertical metrics have been corrected.|
 |**IBM 3270**|WP 3270|Other (see included license)|❌|❌|❌|❌|Monospaced font.|
-|**IBM Plex Mono**|WP Perplex Mono|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
-|**IBM Plex Serif**|WP Perplex Serif|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Based on the "Text" font weight from the variable font, for better e-ink performance. Otherwise, this is unmodified; there are no custom small-caps in this one.|
+|**IBM Plex Mono**|WP Marquee Mono|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
+|**IBM Plex Serif**|WP Marquee|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Based on the "Text" font weight from the variable font, for better e-ink performance. Otherwise, this is unmodified; there are no custom small-caps in this one.|
 |**IM FELL Double Pica**|WP Fell Double Pica|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps, merged from the "SC" font files. Small caps in the Italic style are scaled down letters.|
 |**IM FELL DW Pica**|WP Fell DW Pica|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps, merged from the "SC" font files. Small caps in the Italic style are scaled down letters.|
 |**IM FELL English**|WP Fell English|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps, merged from the "SC" font files. Small caps in the Italic style are scaled down letters.|
@@ -144,7 +144,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Jura**|WP Ticket|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Karma**|WP Korma|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Vertical metrics have been corrected.|
 |**KazukiReiwa**|WP Kazuki|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Japanese characters were removed to reduce font size.|
-|**Kay Pho Du**|WP Kaye|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
+|**Kay Pho Du**|WP Jay|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Kelvinch**|WP Kelvin|SIL Open Font License (version 1.1)|✅|✅|✅|✅|The base fonts supports petite capitals; I created a small-capital opentype table to enable them to work with small-caps and fixed an error that cause ligatures to override the table. The broken kerning tables were removed to allow the font to save. The font has also been hinted.|
 |**Kreon**|WP Crayon|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Kode Mono**|WP Koder|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Monospaced font.|
@@ -165,13 +165,13 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Literata**|WP Illiterata|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Reduces the space between the `H e` kerning pair (in all styles), as well as `S k` (in the non-italic styles). Also fixes a bug with the `d .` kerning pair (in the Regular Italic file only).|
 |**Lora**|WP Arol|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Lotion**|WP In the Basket|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
-|**LT Superior Serif**|WP Superior|SIL Open Font License (version 1.1)|✅|❌|❌|✅|Fixes font metadata.|
+|**LT Superior Serif**|WP Unmatched|SIL Open Font License (version 1.1)|✅|❌|❌|✅|Fixes font metadata.|
 |**M PLUS Code Latin**|WP M MINUS|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Monospaced font.|
 |**Maitree**|WP My Tree|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Mali**|WP Bamako|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Features substantial kerning improvements over the base font.|
 |**Manuale**|WP Manually|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Maple Mono NL**|WP Toronto|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font (no ligature variant).|
-|**Mate**|WP Checkmate|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps. Small caps in the Italic style are scaled down letters.|
+|**Mate**|WP Check|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps. Small caps in the Italic style are scaled down letters.|
 |**Merriweather**|WP Merry Weather|SIL Open Font License (version 1.1)|✅|✅|✅|✅|This fixes an issue which causes ligatures to have priority over small-caps in the base font.|
 |**Miju Goudy**|WP Gout|MIT License|✅|✅|✅|✅|Vertical metrics have been corrected.|
 |**Monaspace Argon**|WP MS A|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
@@ -195,13 +195,13 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**OpenDyslexic 4**|WP OD 4|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Based off OpenDyslexic 4.x. Font left/right bearings have been greatly reduced. The double-story "a" has replaced the single-story a in the Regular/Bold styles (it has been made bolder in the bold style, too).|
 |**Orbit**|WP Galaxy|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font. Ligatures and Korean removed.|
 |**Outfit**|WP Outfitted Classic|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Removes the "outfit" ligature.|
-|**Overlock**|WP Overlocked|SIL Open Font License (version 1.1)|✅|✅|✅|⚠️|Small caps were enabled in the regular style. Scaled-down small cap glyphs were added to the other files. Ligatures were enabled across all files.|
+|**Overlock**|WP Fastened Up|SIL Open Font License (version 1.1)|✅|✅|✅|⚠️|Small caps were enabled in the regular style. Scaled-down small cap glyphs were added to the other files. Ligatures were enabled across all files.|
 |**Overpass**|WP Underpass|SIL Open Font License (version 1.1)|✅|✅|✅|❌|
 |**Patrick Hand**|WP Star|SIL Open Font License (version 1.1)|❌|❌|❌|✅|Fixes the font's broken small-caps opentype table.|
 |**Pixel Code**|WP PixelC|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced.|
 |**PL46**|WP46|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
 |**Półtawski Nowy**|WP Poltergeist|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes incorrect non-breaking space kerning. No further modifications.|
-|**Poly**|WP Polybius|SIL Open Font License (version 1.1)|❌|✅|❌|✅|The regular style already contained true small caps; small caps were created for the italic style based on those glyphs.|
+|**Poly**|WP Glot|SIL Open Font License (version 1.1)|❌|✅|❌|✅|The regular style already contained true small caps; small caps were created for the italic style based on those glyphs.|
 |**Poppins**|WP Mary|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Proggy**|WP Froggy|MIT License|❌|❌|❌|❌|Monospaced font.|
 |**Proza Libre**|WP Prose|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Ligatures have been enabled. Vertical metrics have been corrected.|
@@ -209,13 +209,13 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Radley**|WP Radical|SIL Open Font License (version 1.1)|❌|✅|❌|❌||
 |**Roboto Mono**|WP Bot Mono|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Monospaced font. Corrected the SMCP table in the font and added a C2SC table.|
 |**Roboto Serif**|WP Bot Serif|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
-|**Rosarivo**|WP Rosebud|SIL Open Font License (version 1.1)|❌|✅|❌|❌||
+|**Rosarivo**|WP Thorns|SIL Open Font License (version 1.1)|❌|✅|❌|❌||
 |**Sawarabi Mincho**|WP Zenith|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Japanese characters have been removed.|
 |**Science Gothic**|WP Science|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Uses font instances generated from the variable file. I've used the Light/Semibold files rather than Normal/Bold for better e-ink performance.|
 |**Secuela**|WP Seiklus|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes the font's broken smcp tables. Vertical metrics have been corrected.|
 |**Sedan**|WP Vroom|SIL Open Font License (version 1.1)|❌|✅|❌|⚠️|Small caps in the regular style are true small caps. Small caps in the Italic style are scaled down letters. Custom ligatures were added, and a major kerning fix was made.|
 |**Selectric Mono**|WP Selective|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
-|**Share Tech Mono**|WP Shared Tech Mono|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced.|
+|**Share Tech Mono**|WP Communal|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced.|
 |**Shippori Mincho**|WP S Mincho|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Japanese characters have been removed.|
 |**Sometype Mono**|WP Sum Type Mono|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
 |**Source Code Pro**|WP SCode Pro|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
@@ -241,7 +241,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Vesper Libre**|WP Venus|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Devanagari characters have been removed.|
 |**Vollkorn**|WP Korn|SIL Open Font License (version 1.1)|✅|✅|✅|✅|The regular and bold styles already contained true small caps; small caps were created for the italic/bold italic styles based on those glyphs.|
 |**Winky Sans**|WP Rip Van Winkle|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Kerning is lifted from the "Rough" font style (it's more robust than the base file's kerning).|
-|**X Typewriter**|WP Y Typewriter|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Monospaced font. Improves the font's quotation marks.|
+|**X Typewriter**|WP Y Ribbon|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Monospaced font. Improves the font's quotation marks.|
 |**XCharter**|WPCharter|Bitstream Free font license|✅|✅|✅|✅|Deleted the buggy and uneven small-cap glyphs. Made the oldstyle alternate `1` glyph the main glyph, and vice versa. Vertical metrics have been corrected.|
 |**Young Serif**|WP Younger Serif|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes broken font metadata.|
 |**Ysabeau**|WP Eezahboh|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Italic/Bold italics generated using the regular/bold style glyphs.|
