@@ -29,6 +29,14 @@ I am also keeping my vast catalog of catalog of fonts that were modified to have
 - I don't like how the engine handles scaled down small-caps for monospaced fonts, as it breaks monospacing (note: this is an issue with *all* ereading apps due to the technical limitations of faking small-caps).
 - The KOReader engine scales glyphs to 75% of their height. This is a pretty decent choice, given the engine can only choose one number to scale by, but this is an imperfect solution for every font. Small-capitals should ideally be at least a font's x-height % tall, plus ideally a little taller than that (10-20% taller than the x-height is generally the ideal). If the x-height of a font is, say, 80%, the small-caps will look anemic. My fonts have had their small-caps based on the X-height (+10-20%, as needed), rather than a flat percentage, so they tend to be sized more appropriately.  
 
+**Permission to use my reserved font names for modified/rasterized font versions**
+
+As the copyright holder for the Reserved Font Names (`WP*`, etc.) declared for the fonts in the "Modified Fonts" section of this repository (where the SIL OFL applies), I grant permission to retain those Reserved Font Names when converting or rasterizing those fonts into another file or device format (such as `.otf`, `.ttf`, `.woff`, `.woff2`, or precompiled bitmap formats).
+
+Please note that this permission applies only to the Reserved Font Names I declared. If using a font whose original author also declared a Reserved Font Name, you must still comply with the upstream author's Reserved Font Name restrictions unless you have separate permission from them.
+
+*Fonts with RFNs by other authors should be located in the "Unmodified Fonts" section; if you spot any RFN conflicts in my existing fonts, please open an issue and I will rename the font(s) in question.*
+
 **Q: How do I install these?**  
 **A:** See the user guide here: https://koreader.rocks/user_guide/#L2-fonts. In general, you can just download the latest releases and drag all the font folders into KOReader's fonts folder (tip: you can also download fonts individually by exploring the repo a bit). *Be advised that the TeX Gyre fonts (and possibly some others I've forgetten) are distributed in their original .zip files to comply with their license terms, so you'll need to extract those first before you can use them, too.*
 
