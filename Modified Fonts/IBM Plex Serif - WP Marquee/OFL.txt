@@ -1,7 +1,7 @@
 Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
 
-(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts), with reserved font
-name WP Marquee. Based on IBM Plex Serif v.1.0.
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts),
+with reserved font name WP Marquee. Based on IBM Plex Serif v.1.0.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 
