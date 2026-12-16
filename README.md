@@ -244,6 +244,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Tienne**|WP Yours|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Enabled ligatures.|
 |**Tribun ADF Std**|WP Tribute|GNU GENERAL PUBLIC LICENSE Version 2|✅|✅|✅|❌|Improves metrics and kerning for the font's ligatures.|
 |**Typey McTypeface**|WP Face Off|SIL Open Font License (version 1.1)|❌|✅|❌|❌||
+|**Typr**|WP Typer|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
 |**Ubuntu Mono**|Ubuntu Mono derivative WP|UBUNTU FONT LICENCE|✅|✅|✅|❌|Monospaced font. The font is named differently than other fonts in this repo due to the font's license terms.|
 |**Ubuntu Sans**|Ubuntu Sans derivative WP|UBUNTU FONT LICENCE|✅|✅|✅|✅|The font is named differently than other fonts in this repo due to the font's license terms. Italic/Bold Italic small caps are oblique versions of the true small caps from the regular/bold styles.|
 |**Vesper Libre**|WP Venus|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Devanagari characters have been removed.|
