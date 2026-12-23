@@ -92,6 +92,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Comic Shanns**|WP Funny Shanns|MIT License|❌|❌|❌|❌|Monospaced font.|
 |**Commit Mono**|WP Committed|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
 |**Cochineal**|WP Red Dye|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes a glyph bug. Vertical metrics have also been corrected.|
+|**Connery Scotch**|WP Century Egg|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes bugs with the font's metadata and graphical bugs with the `X`/`x.smcp` glyphs in the italic file.|
 |**Courier Prime**|WP Prime Time|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font. Ligatures have been disabled.|
 |**Crete Round**|WP Cretan|SIL Open Font License (version 1.1)|❌|✅|❌|❌|Vertical metrics have been corrected.|
 |**Crimson Pro**|WP Seeing Red|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
