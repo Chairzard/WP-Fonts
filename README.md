@@ -83,10 +83,10 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**BIZ UDPMincho**|WP B Mincho|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Japanese characters have been removed.|
 |**Bitter**|WP Sour|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Fixes bugs with the fi/ffi ligatures and the small-caps table.|
 |**Bitter (traditional x)**|WP Sxur|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Swaps the lowercase x for the more traditional version. (`x` and `x.ss01`). Same bug fixes as above.|
-|**Bona Nova**|WP Bona|SIL Open Font License (version 1.1)|✅|✅|❌|✅|Fixes a bug in the base italic file; no further changes.|
 |**Caladea**|WP Calamari|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Cascadia Mono**|WP Dishwasher|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
 |**Cause**|WP Just|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
+|**Charis**|WP Chisel|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Adds small-cap kerning.|
 |**Cohaerentia**|WP Coherent|SIL Open Font License (version 1.1)|❌|✅|❌|✅|Small caps merged from the standalone .sc file and copied into the Regular file. The same was done for the Italic file, with a reduced font weight and a little tweaking. Vertical metrics have also been corrected.|
 |**Comic Relief**|WP Class Clown|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Comic Shanns**|WP Funny Shanns|MIT License|❌|❌|❌|❌|Monospaced font.|
@@ -123,6 +123,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**FreeSerif**|WP FreerSerif|GNU GENERAL PUBLIC LICENSE Version 3|✅|✅|✅|✅|Copies small-cap kerning from the italic style to the bold italic style. Vertical metrics have been corrected.|
 |**Gelasio**|WP Sorberto|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Gensco**|WP Lucretia|SIL Open Font License (version 1.1)|❌|❌|❌|❌||
+|**Gentium Book**|WP Prescott|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Adds small-cap kerning.|
 |**Geom**|WP Geometry|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**GFS Galatea**|WP Galatians|SIL Open Font License (version 1.1)|✅|❌|❌|❌|Vertical metrics have been corrected.|
 |**Glacial Indifference**|WP Titanic|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
@@ -168,7 +169,8 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Liberation Mono**|WP Libertino Mono|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font. Vertical metrics have been corrected.|
 |**Liberation Sans**|WP Libertino Sans|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Vertical metrics have been corrected.|
 |**Liberation Serif**|WP Libertino Serif|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Ligatures have been enabled, a kerning error was fixed, and vertical metrics have been corrected. (my changes mean the font is no longer metrically-compatible with Times New Roman).|
-|**Libre Baskerville**|WP Mortimer|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
+|**Libertinus Serif**|WP Freedom|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Features reduced word spacing and improved quotation mark kerning.|
+|**Libre Baskerville**|WP Mortimer|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Fixes a metadata bug that prevents the font from rendering correctly in KOReader.|
 |**Libre Caslon Text**|WP Caslon|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Linden Hill**|WP Hill House|SIL Open Font License (version 1.1)|❌|✅|❌|✅|The regular style already contained true small caps; small caps were created for the italic style based on those glyphs.|
 |**Literata**|WP Illiterata|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Reduces the space between the `H e` kerning pair (in all styles), as well as `S k` (in the non-italic styles). Also fixes a bug with the `d .` kerning pair (in the Regular Italic file only).|

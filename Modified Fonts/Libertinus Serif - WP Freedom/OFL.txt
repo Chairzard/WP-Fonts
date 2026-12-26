@@ -1,7 +1,8 @@
-Copyright (c) 2010-2014 Sebastian Kosch, with Reserved Font Name Crimson.
+Copyright © 2012-2024 The Libertinus Project Authors,
+with Reserved Font Name "Linux Libertine", "Biolinum", "STIX Fonts".
 
-Copyright (c) 2016--2021, Michael Sharpe (msharpe@ucsd.edu),
-with Reserved Font Name Cochineal.
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts),
+with reserved font name WP Freedom. Based on Libertinus Serif v7.051.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -21,7 +22,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The

@@ -1,9 +1,12 @@
-Copyright © 2012-2024 The Libertinus Project Authors,
-with Reserved Font Name "Linux Libertine", "Biolinum", "STIX Fonts".
+Copyright (c) 1997-2026 SIL Global (https://www.sil.org/)
+with Reserved Font Names "Charis" and "SIL".
+
+(c) 2026 Winston Payne/Chairzard (https://github.com/Chairzard/WP-Fonts),
+with reserved font name WP Chisel. Based on Charis v.7.0.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------
