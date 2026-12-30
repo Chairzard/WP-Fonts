@@ -107,7 +107,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**DP Sans Mono**|WP Proofreader|Other (see included license)|❌|❌|❌|❌|Monospaced font.|
 |**Drafting Mono**|WP Drafting|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Monospaced font. Modified to enable the monospace flag in KOReader. Vertical metrics have also been corrected.|
 |**DSE Typewriter**|WP ETF|SIL Open Font License (version 1.1)|❌|❌|❌|❌|Monospaced font.|
-|**EB Garamond**|WP Garamond|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Combines the small caps kerning used in Garamontio with Octavio Pardo's EB Garamond font. Out of an abudance of caution, I've disabled petite caps (ebooks *almost* never use them, but I didn't fix those, so I don't want books to accidentally call them).|
+|**EB Garamond**|WP Garamond|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Combines the small caps kerning used in Garamontio with Octavio Pardo's EB Garamond font. Out of an abudance of caution, I've disabled petite caps (ebooks *almost* never use them, but I didn't fix those, so I don't want books to accidentally call them). `fj` ligature has been made a standard ligature.|
 |**Eczar**|WP Ick|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
 |**Electrum ADF**|WP Electric|GNU GENERAL PUBLIC LICENSE Version 2|✅|✅|✅|✅|Fixes metadata bugs and enables oldstyle figures.|
 |**Enriqueta**|WP Silkscreen|SIL Open Font License (version 1.1)|✅|❌|❌|❌||
@@ -173,7 +173,7 @@ Below is a complete list of modified fonts in this repo, and the modifications t
 |**Libre Baskerville**|WP Mortimer|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Fixes a metadata bug that prevents the font from rendering correctly in KOReader.|
 |**Libre Caslon Text**|WP Caslon|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Linden Hill**|WP Hill House|SIL Open Font License (version 1.1)|❌|✅|❌|✅|The regular style already contained true small caps; small caps were created for the italic style based on those glyphs.|
-|**Literata**|WP Illiterata|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Reduces the space between the `H e` kerning pair (in all styles), as well as `S k` (in the non-italic styles). Also fixes a bug with the `d .` kerning pair (in the Regular Italic file only).|
+|**Literata**|WP Illiterata|SIL Open Font License (version 1.1)|✅|✅|✅|✅|Reduces the space between the `H e` kerning pair (in all styles), as well as `S k` (in the non-italic styles). Also fixes a bug with the `d .` kerning pair (in the Regular Italic file only). Created a custom `fj` ligature.|
 |**Lora**|WP Arol|SIL Open Font License (version 1.1)|✅|✅|✅|❌||
 |**Lotion**|WP In the Basket|SIL Open Font License (version 1.1)|✅|✅|✅|❌|Monospaced font.|
 |**LT Superior Serif**|WP Unmatched|SIL Open Font License (version 1.1)|✅|❌|❌|✅|Fixes font metadata.|
